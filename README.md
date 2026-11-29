@@ -17,7 +17,7 @@
 
 I'm a software architect and tech lead with **16+ years** of experience on critical, high-traffic platforms. I turn business needs into architectures that scale, lead the teams that build them, and stay hands-on in the code.
 
-I work across stacks: the language is a tool, the architecture is the job. I have designed microservices, event-driven and API-first systems, identity platforms and cloud infrastructures, most recently the subscription, payment and SSO platforms of two major French media groups, **Le Monde** and **Le Figaro**.
+I work across stacks: the language is a tool, the architecture is the job. I have designed microservices, event-driven and API-first systems, identity platforms and cloud infrastructures, most recently the subscription, payment and SSO platforms of two major French media groups: **Le Monde** (750K+ subscribers) and **Le Figaro**.
 
 Today I also bring **generative AI into production engineering**: MCP servers, agentic workflows and guardrails that let LLMs work safely with live systems.
 
@@ -32,7 +32,7 @@ Today I also bring **generative AI into production engineering**: MCP servers, a
 
 ### Highlights
 
-- 📈 Architecture owner of a platform serving **1.5M+ users/day** across the 5 titles of the Le Monde group, and of the Figaro group platform with **400K+ subscribers**
+- 📈 Architecture owner of the subscription platform of the Le Monde group: **750K+ subscribers** and **1.5M+ users/day** across 5 titles (Le Monde, Télérama, L'Obs, Courrier international, Le Monde diplomatique)
 - 🏗️ Defined the **microservices architecture and technical standards** for the entire Figaro group
 - 🔐 Designed two group-wide **identity / SSO platforms**: OAuth 2.1 / OIDC, PKCE, refresh token rotation, MFA, partner M2M
 - 🤖 **3 MCP servers** and shared AI tooling adopted by **19+ people** across several teams, production investigations cut **from one day to one hour**
@@ -114,7 +114,7 @@ Today I also bring **generative AI into production engineering**: MCP servers, a
 
 | Company | Role | |
 |---|---|---|
-| **Le Monde** | **Tech Lead & Software Architect**: architecture owner of the subscription, payment and SSO platform of 5 titles, generative AI champion (MCP servers, agentic tooling) | 2025 - now |
+| **Le Monde** | **Tech Lead & Software Architect**: architecture owner of the subscription, payment and SSO platform of 5 titles, **750K+ subscribers**, generative AI champion (MCP servers, agentic tooling) | 2025 - now |
 | **Le Figaro** | **Tech Lead & Web/API Architect**: microservices architecture and standards for the group, OAuth2 SSO for 400K+ subscribers, team of 14. Before that, built the Figaro Live video platform | 2017 - 2025 |
 | Atos, Feetzi, NextRoad, Optédif... | **Lead Developer, Cloud Architect**: marketplace, cloud-native AWS architecture (-50% costs), SaaS APIs, e-learning platform | 2017 - 2022 |
 | **Bourse Direct** | **Lead Developer**: full rewrite of the online brokerage platform, team of 6 | 2015 - 2017 |
