@@ -53,16 +53,6 @@ Most recently: the subscription, payment and SSO platforms of **Le Monde** (750K
 | **Identity & payments** | Auth0 / Okta, Stripe, Salesforce, Chargebee |
 | **Observability** | Grafana, Prometheus, ELK, Playwright, PHPUnit, Behat |
 
-### Experience
-
-| Company | Role | |
-|---|---|---|
-| **Le Monde** | **Tech Lead & Software Architect**: subscription, payment and SSO platform of 5 titles, 750K+ subscribers, generative AI champion | 2025 - now |
-| **Le Figaro** | **Tech Lead & Web/API Architect**: microservices and standards for the group, OAuth2 SSO for 400K+ subscribers, team of 14. Before that, the Figaro Live video platform | 2017 - 2025 |
-| Atos, Feetzi, NextRoad, Optédif... | **Lead Developer, Cloud Architect**: marketplace, cloud-native AWS architecture, SaaS APIs | 2017 - 2022 |
-| **Bourse Direct** | **Lead Developer**: full rewrite of the online brokerage platform, team of 6 | 2015 - 2017 |
-| Tritux, SQLI... | Lead Developer, Senior Developer | 2010 - 2015 |
-
 ### Open source
 
 **AI agents & MCP**
