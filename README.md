@@ -126,22 +126,20 @@ Today I also bring **generative AI into production engineering**: MCP servers, a
 
 | Project | What it does |
 |---|---|
-| [postgresdb-mcp](https://github.com/nayzo/postgresdb-mcp) | MCP server for PostgreSQL across environments, fail-closed write protection |
-| [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly) | Read-only PostgreSQL MCP server, stdio or HTTP |
-| [jira-mcp](https://github.com/nayzo/jira-mcp) | MCP server for Jira Cloud with Zephyr test steps |
-| [ai-skills](https://github.com/nayzo/ai-skills) | Shared AI agent skills, including a Git worktree manager for parallel agent work |
+| [postgresdb-mcp](https://github.com/nayzo/postgresdb-mcp) | MCP server giving AI assistants access to PostgreSQL across environments, with fail-closed write protection |
+| [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly) | Strictly read-only PostgreSQL MCP server, local (stdio) or hosted (HTTP) |
+| [jira-mcp](https://github.com/nayzo/jira-mcp) | MCP server for Jira Cloud, with Zephyr test steps |
+| [ai-skills](https://github.com/nayzo/ai-skills) | Git worktree manager to run AI agents in parallel, for Claude Code, Cursor and OpenCode |
 
-**Libraries**
+**Libraries** · PHP 8.1 to 8.5, Symfony 6.4 to 8, tested on every combination
 
 | Project | What it does | |
 |---|---|---|
 | [NzoUrlEncryptorBundle](https://github.com/nayzo/NzoUrlEncryptorBundle) | Authenticated encryption of URL parameters and data, with key rotation | ![stars](https://img.shields.io/github/stars/nayzo/NzoUrlEncryptorBundle?style=flat-square&label=★) |
-| [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) | JSON Schema / OpenAPI validation of HTTP requests | ![stars](https://img.shields.io/github/stars/nayzo/json-schema-validator-bundle?style=flat-square&label=★) |
-| [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) | Simple query language on top of Elasticsearch | ![stars](https://img.shields.io/github/stars/nayzo/NzoElasticQueryBundle?style=flat-square&label=★) |
-| [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) | Serve and download files safely | ![stars](https://img.shields.io/github/stars/nayzo/NzoFileDownloaderBundle?style=flat-square&label=★) |
-| [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) | Crawl a site and collect its links and assets | ![stars](https://img.shields.io/github/stars/nayzo/NzoGrabberBundle?style=flat-square&label=★) |
-| [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle) | Honeypot form protection against spam bots | ![stars](https://img.shields.io/github/stars/nayzo/NzoHoneypotBundle?style=flat-square&label=★) |
-| [mermaid-md-to-pdf-converter](https://github.com/nayzo/mermaid-md-to-pdf-converter) | Markdown with Mermaid diagrams to styled PDF | |
-| [Clictopay](https://github.com/nayzo/Clictopay) | PrestaShop online payment module for SMT (Tunisia) | |
+| [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) | Safe query language on top of Elasticsearch, with a field allow list and bounded queries | ![stars](https://img.shields.io/github/stars/nayzo/NzoElasticQueryBundle?style=flat-square&label=★) |
+| [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) | Validates HTTP requests and responses against an OpenAPI contract | ![stars](https://img.shields.io/github/stars/nayzo/json-schema-validator-bundle?style=flat-square&label=★) |
+| [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) | Streams and downloads files safely, local or remote | ![stars](https://img.shields.io/github/stars/nayzo/NzoFileDownloaderBundle?style=flat-square&label=★) |
+| [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) | Bounded, SSRF-safe crawler that collects links and assets | ![stars](https://img.shields.io/github/stars/nayzo/NzoGrabberBundle?style=flat-square&label=★) |
+| [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle) | Accessible honeypot field against form spam bots | ![stars](https://img.shields.io/github/stars/nayzo/NzoHoneypotBundle?style=flat-square&label=★) |
 
 <p align="center"><sub>Symfony Certified Expert Developer (SensioLabs) · AWS Solutions Architect training · 🇫🇷 French · 🇬🇧 English · Native Arabic</sub></p>
