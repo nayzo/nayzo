@@ -140,6 +140,7 @@ Today I also bring **generative AI into production engineering**: MCP servers, a
 | [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) | Validates HTTP requests and responses against an OpenAPI contract | ![stars](https://img.shields.io/github/stars/nayzo/json-schema-validator-bundle?style=flat-square&label=★) |
 | [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) | Streams and downloads files safely, local or remote | ![stars](https://img.shields.io/github/stars/nayzo/NzoFileDownloaderBundle?style=flat-square&label=★) |
 | [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) | Bounded, SSRF-safe crawler that collects links and assets | ![stars](https://img.shields.io/github/stars/nayzo/NzoGrabberBundle?style=flat-square&label=★) |
+| [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) | Minimal AWS S3 and S3-compatible client with IAM role support and presigned URLs | ![stars](https://img.shields.io/github/stars/nayzo/NzoS3AwsBundle?style=flat-square&label=★) |
 | [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle) | Accessible honeypot field against form spam bots | ![stars](https://img.shields.io/github/stars/nayzo/NzoHoneypotBundle?style=flat-square&label=★) |
 
 <p align="center"><sub>Symfony Certified Expert Developer (SensioLabs) · AWS Solutions Architect training · 🇫🇷 French · 🇬🇧 English · Native Arabic</sub></p>
