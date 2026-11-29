@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Ala Eddine Khefifi 👋</h1>
 
 <p align="center">
-  <b>Tech Lead & Software Architect</b> · Microservices, Cloud & Generative AI
+  <b>Tech Lead & Software Architect</b> · <b>AI Engineering & Agentic Workflows</b> · Microservices & Cloud
   <br/>
-  Symfony Certified Expert · 16+ years on high-traffic systems · Paris, France
+  16+ years on high-traffic systems · Symfony Certified Expert · Paris, France
 </p>
 
 <p align="center">
@@ -16,16 +16,25 @@
 
 ### About me
 
-I design and run the backends behind subscription platforms of major French media groups, **Le Monde** and **Le Figaro**: microservices, API-first and event-driven architectures, in production on AWS, GCP and Kubernetes. I lead the teams that build them, up to 14 developers.
+Software architect with **16+ years** of experience, I bring **generative AI into real production engineering**: I design MCP servers, AI skills and agentic workflows that let LLMs work safely with live systems, and I set the standards that both developers and AI agents follow.
 
-I'm also the generative AI champion of my engineering team: I build **MCP servers, AI skills and agentic workflows** (Claude Code, Codex) that connect LLMs to production systems, with strict guardrails.
+My background is the backend of critical, high-traffic platforms: the subscription, payment and SSO systems of **Le Monde** and **Le Figaro**, built on microservices, API-first and event-driven architectures, running on AWS, GCP and Kubernetes. I lead the teams that build them, up to 14 developers.
+
+### 🤖 AI engineering
+
+- **MCP servers in production**: 3 servers (TypeScript, MCP SDK) connecting LLMs to PostgreSQL across environments, an ERP API and Jira
+- **Guardrails by design**: read-only by default, human approval before any write, personal data never exposed to the model
+- **Agentic team tooling** with Claude Code and Codex: shared skills (standards, code review, production investigation), parallel agents in isolated Git worktrees, AI code review in CI
+- **Multi-agent orchestration**: one agent plans and decides, others explore, review and write code in sandboxes, with cross-reviews before merge
+- **Adoption beyond engineering**: used by 19+ people across several teams, including product and leadership. Production investigations now take **one hour instead of one day**
+- Prompt and context engineering, LLM integration in backend systems, AI-assisted modernization of legacy code
 
 ### Highlights
 
+- 🤖 **3 MCP servers** and shared AI skills adopted by **19+ users**, production debugging cut **from one day to one hour**
 - 📈 **1.5M+ users/day** on the subscription platform and SSO of the 5 Le Monde group titles, **400K+ subscribers** on the Figaro group platform
-- 🤖 **3 MCP servers** and shared AI skills adopted by **19+ users** (devs, PMs, product leadership), production debugging cut **from one day to one hour**
-- 🔐 Designed two group-wide **SSO / OAuth2** platforms (Symfony 8, FrankenPHP, Auth0/Okta)
-- 🔄 **~70K events/day** synced to Salesforce, **+60% throughput** on the ERP sync
+- 🔐 Two group-wide **SSO** platforms: OAuth 2.1 / OIDC with PKCE, refresh token rotation and MFA (Symfony 8, FrankenPHP, Auth0/Okta)
+- 🔄 **~70K events/day** synced to Salesforce, **+60% throughput** on the ERP sync, zero duplicate orders
 - ☁️ **-50% AWS costs** on a cloud-native architecture built from scratch
 - 👥 Teams of **up to 14 developers** led, hired and mentored
 
@@ -37,6 +46,9 @@ I'm also the generative AI champion of my engineering team: I build **MCP server
 <img src="https://img.shields.io/badge/Codex-412991?style=flat-square" alt="Codex"/>
 <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor"/>
 <img src="https://img.shields.io/badge/OpenCode-333333?style=flat-square" alt="OpenCode"/>
+<img src="https://img.shields.io/badge/Anthropic_Claude-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
+<img src="https://img.shields.io/badge/OpenAI_GPT-412991?style=flat-square" alt="OpenAI GPT"/>
+<img src="https://img.shields.io/badge/LiteLLM-1F2937?style=flat-square" alt="LiteLLM"/>
 
 **Languages & frameworks**<br/>
 <img src="https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
@@ -85,6 +97,8 @@ I'm also the generative AI champion of my engineering team: I build **MCP server
 <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square" alt="Salesforce"/>
 <img src="https://img.shields.io/badge/Chargebee-FF7846?style=flat-square" alt="Chargebee"/>
 
+**AI practices:** MCP · Agentic workflows · Multi-agent orchestration · Prompt & context engineering · AI code review · AI guardrails
+
 **Architecture:** Microservices · Event-driven · API-first · DDD · CQRS · Clean Architecture · REST · GraphQL · OpenAPI · Idempotency · High availability
 
 ### Open source
@@ -120,8 +134,8 @@ I'm also the generative AI champion of my engineering team: I build **MCP server
 
 | | Role | |
 |---|---|---|
-| **Le Monde** | Tech Lead & Software Architect, subscription, payment & user lifecycle platform | 2025 - now |
-| **Le Figaro** | Tech Lead & Web/API Architect (Agora), then Senior Developer (Figaro Live video platform) | 2017 - 2025 |
+| **Le Monde** | Tech Lead & Software Architect: subscription, payment & SSO platform, **generative AI champion** (MCP servers, agentic tooling) | 2025 - now |
+| **Le Figaro** | Tech Lead & Web/API Architect: microservices and OAuth2 SSO for 400K+ subscribers, team of 14. Before that, the Figaro Live video platform | 2017 - 2025 |
 | **Bourse Direct** | Lead Developer, full rewrite of the online brokerage platform | 2015 - 2017 |
 | Atos, Feetzi, Nextroad, SQLI... | Lead Developer, Cloud Architect, Senior Symfony Developer | 2010 - 2022 |
 
