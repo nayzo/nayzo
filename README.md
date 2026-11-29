@@ -143,4 +143,10 @@ Today I also bring **generative AI into production engineering**: MCP servers, a
 | [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) | Minimal AWS S3 and S3-compatible client with IAM role support and presigned URLs | ![stars](https://img.shields.io/github/stars/nayzo/NzoS3AwsBundle?style=flat-square&label=★) |
 | [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle) | Accessible honeypot field against form spam bots | ![stars](https://img.shields.io/github/stars/nayzo/NzoHoneypotBundle?style=flat-square&label=★) |
 
+**Tools**
+
+| Project | What it does | |
+|---|---|---|
+| [mermaid-md-to-pdf-converter](https://github.com/nayzo/mermaid-md-to-pdf-converter) | CLI and Node.js API that turns Markdown with Mermaid diagrams into PDF, offline and sandboxed | ![npm](https://img.shields.io/npm/v/mermaid-md-to-pdf-converter?style=flat-square) |
+
 <p align="center"><sub>Symfony Certified Expert Developer (SensioLabs) · AWS Solutions Architect training · 🇫🇷 French · 🇬🇧 English · Native Arabic</sub></p>
