@@ -53,31 +53,11 @@ Most recently: the subscription, payment and SSO platforms of **Le Monde** (750K
 | **Identity & payments** | Auth0 / Okta, Stripe, Salesforce, Chargebee |
 | **Observability** | Grafana, Prometheus, ELK, Playwright, PHPUnit, Behat |
 
-### Open source
+### More open source
 
-**AI agents & MCP**
+Besides the pinned projects below:
 
-| Project | What it does | |
-|---|---|---|
-| [postgresdb-mcp](https://github.com/nayzo/postgresdb-mcp) | PostgreSQL for AI assistants across environments, reads enforced by PostgreSQL, confirmed writes | [![npm](https://img.shields.io/npm/v/@nayzo/postgresdb-mcp?style=flat-square)](https://www.npmjs.com/package/@nayzo/postgresdb-mcp) |
-| [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly) | Strictly read-only PostgreSQL for AI assistants, local or hosted | [![npm](https://img.shields.io/npm/v/@nayzo/mcp-postgresdb-readonly?style=flat-square)](https://www.npmjs.com/package/@nayzo/mcp-postgresdb-readonly) |
-| [jira-mcp](https://github.com/nayzo/jira-mcp) | Jira Cloud and Zephyr for AI assistants, safe by default | [![npm](https://img.shields.io/npm/v/@nayzo/jira-mcp?style=flat-square)](https://www.npmjs.com/package/@nayzo/jira-mcp) |
-| [ai-skills](https://github.com/nayzo/ai-skills) | Run coding agents in parallel in isolated Git worktrees (Claude Code, Cursor, OpenCode) | |
-
-**Libraries & tools**
-
-| Project | What it does | |
-|---|---|---|
-| [NzoUrlEncryptorBundle](https://github.com/nayzo/NzoUrlEncryptorBundle) | Authenticated encryption of URL parameters and data, with key rotation | ![stars](https://img.shields.io/github/stars/nayzo/NzoUrlEncryptorBundle?style=flat-square&label=★) |
-| [Clictopay](https://github.com/nayzo/Clictopay) | ClicToPay card payments for PrestaShop 1.7.8 to 9, verified server side | ![stars](https://img.shields.io/github/stars/nayzo/Clictopay?style=flat-square&label=★) |
-| [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) | Safe query language on top of Elasticsearch | |
-| [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) | Validates HTTP requests and responses against an OpenAPI contract | |
-| [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) | Streams and downloads files safely | |
-| [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) | Bounded, SSRF-safe crawler | |
-| [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) | Minimal S3 client with IAM role support and presigned URLs | |
-| [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle) | Accessible honeypot field against form spam | |
-| [mermaid-md-to-pdf-converter](https://github.com/nayzo/mermaid-md-to-pdf-converter) | Markdown with Mermaid diagrams to PDF, offline and sandboxed | [![npm](https://img.shields.io/npm/v/mermaid-md-to-pdf-converter?style=flat-square)](https://www.npmjs.com/package/mermaid-md-to-pdf-converter) |
-
-The Symfony bundles support PHP 8.1 to 8.5 and Symfony 6.4 to 8, with CI on every combination.
+- **MCP:** [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly), strictly read-only PostgreSQL for AI assistants
+- **Symfony bundles** (PHP 8.1 to 8.5, Symfony 6.4 to 8): [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) · [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) · [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) · [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) · [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) · [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle)
 
 <p align="center"><sub>Symfony Certified Expert Developer (SensioLabs) · AWS Solutions Architect training · 🇫🇷 French · 🇬🇧 English · Native Arabic</sub></p>
