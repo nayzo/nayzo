@@ -63,4 +63,10 @@ You can also look at these projects, in addition to the pinned ones below.
 - [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly) gives AI assistants strictly read-only access to PostgreSQL
 - Symfony bundles for PHP 8.1 to 8.5 and Symfony 6.4 to 8, including [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) · [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) · [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) · [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) · [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) · [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle)
 
-<p align="center"><sub><a href="https://connect.symfony.com/profile/nayzo">Symfony Certified Expert Developer</a></sub></p>
+<p align="center">
+  <a href="https://connect.symfony.com/profile/nayzo">
+    <img src="assets/symfony-certified.png" alt="Symfony certification badge" width="90"/>
+    <br/>
+    <sub>Symfony Certified Expert Developer</sub>
+  </a>
+</p>
