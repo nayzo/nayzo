@@ -13,18 +13,19 @@
 
 ---
 
-I'm a software architect and tech lead who turns business needs into architectures that scale, leads the teams that build them, and stays hands-on in the code. I work across stacks: the language is a tool, the architecture is the job.
+I'm a software architect and tech lead. I design systems that handle heavy traffic, lead the teams that build them, and still write code. I choose the stack to fit the problem.
 
-Most recently: the subscription, payment and SSO platforms of **Le Monde** (750K+ subscribers) and **Le Figaro**, and bringing **generative AI into production engineering** with MCP servers, agentic workflows and guardrails.
+I currently work on the subscription, payment and SSO platform at Le Monde, after eight years at Le Figaro. I also build MCP servers and agent workflows that let AI assistants work safely with production systems.
 
 ### Highlights
 
-- 📈 Architecture owner of the Le Monde group subscription platform: **750K+ subscribers**, **1.5M+ users/day**, 5 titles
-- 🏗️ Microservices architecture and technical standards for the whole **Figaro group**, two group-wide **SSO platforms** (OAuth 2.1 / OIDC)
-- 🤖 **3 MCP servers in production** with guardrails (read-only by default, human approval before writes), used by **19+ people**: production investigations went **from one day to one hour**
-- 🧠 Agentic team tooling with Claude Code and Codex: shared skills, parallel agents in isolated worktrees, AI code review in CI
-- 🔄 **~70K events/day** to Salesforce, **-50% cloud costs** on an architecture built from scratch
-- 👥 Teams of **up to 14 developers** led, hired and mentored
+- I own the architecture of Le Monde group's subscription platform, with **750K+ subscribers** and **1.5M+ users a day** across 5 titles
+- I built 3 MCP servers with strict guardrails, now used by **19+ people**. Production investigations take **an hour instead of a day**
+- I set up our team's Claude Code and Codex tooling, with shared skills, parallel agents and AI code review in CI
+- I designed two SSO platforms, one for Le Monde group and one for Le Figaro group, where I also defined the microservices standards
+- At Le Monde, I built the Salesforce sync that handles **~70K events a day**
+- On a freelance project, I built an AWS architecture from scratch and cut infrastructure costs by **50%**
+- I have led, hired and mentored teams of **up to 14 developers**
 
 ### Tech stack
 
@@ -45,19 +46,19 @@ Most recently: the subscription, payment and SSO platforms of **Le Monde** (750K
 
 | | |
 |---|---|
-| **Architecture** | Microservices, event-driven, API-first, DDD, CQRS, REST, GraphQL, OpenAPI, OAuth 2.1 / OIDC, high availability |
-| **AI** | MCP, agentic workflows, multi-agent orchestration, prompt and context engineering, AI code review, guardrails |
-| **Languages** | TypeScript, Node.js, PHP, Symfony, API Platform, Python, Go, React |
-| **Cloud & DevOps** | AWS, GCP, Kubernetes, Helm, Argo CD, Terraform, Docker, GitHub Actions, Fastly |
-| **Data & messaging** | PostgreSQL, MySQL, MongoDB, Redis / Valkey, Elasticsearch, RabbitMQ, Pub/Sub, SQS |
-| **Identity & payments** | Auth0 / Okta, Stripe, Salesforce, Chargebee |
-| **Observability** | Grafana, Prometheus, ELK, Playwright, PHPUnit, Behat |
+| **Architecture** | Microservices, event-driven, API-first, DDD, CQRS, Clean Architecture, REST, GraphQL, OpenAPI, WebSocket, OAuth 2.1 / OIDC, idempotency, high availability |
+| **AI** | Claude Code, Codex, Cursor, OpenCode, MCP SDK, agentic workflows, multi-agent orchestration, prompt and context engineering, AI code review, guardrails |
+| **Languages & frameworks** | TypeScript, Node.js, React, Python, Go, PHP, Symfony, API Platform, FrankenPHP, Phalcon |
+| **Cloud & DevOps** | AWS (EKS, CloudFront), GCP, Kubernetes, Helm, Argo CD, Terraform, Docker, GitHub Actions, GitLab CI, Jenkins, Ansible, Fastly, Varnish, Nginx |
+| **Data & messaging** | PostgreSQL, Aurora, MySQL, MariaDB, MongoDB, Redis / Valkey, Elasticsearch, RabbitMQ, Pub/Sub, SQS |
+| **Identity & payments** | Auth0 / Okta, Stripe, PayPal, Google Play, iTunes, Subscribe with Google (SWG), Salesforce, Chargebee |
+| **Observability & quality** | Grafana, Prometheus, InfluxDB, Telegraf, ELK, Playwright, PHPUnit, Behat, TDD, BDD, OWASP |
 
 ### More open source
 
-Besides the pinned projects below:
+You can also look at these projects, in addition to the pinned ones below.
 
-- **MCP:** [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly), strictly read-only PostgreSQL for AI assistants
-- **Symfony bundles** (PHP 8.1 to 8.5, Symfony 6.4 to 8): [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) · [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) · [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) · [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) · [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) · [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle)
+- [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly) gives AI assistants strictly read-only access to PostgreSQL
+- Symfony bundles for PHP 8.1 to 8.5 and Symfony 6.4 to 8, including [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) · [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) · [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) · [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) · [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) · [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle)
 
 <p align="center"><sub><a href="https://connect.symfony.com/profile/nayzo">Symfony Certified Expert Developer</a></sub></p>
