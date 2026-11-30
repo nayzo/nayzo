@@ -60,4 +60,4 @@ Besides the pinned projects below:
 - **MCP:** [mcp-postgresdb-readonly](https://github.com/nayzo/mcp-postgresdb-readonly), strictly read-only PostgreSQL for AI assistants
 - **Symfony bundles** (PHP 8.1 to 8.5, Symfony 6.4 to 8): [NzoElasticQueryBundle](https://github.com/nayzo/NzoElasticQueryBundle) · [json-schema-validator-bundle](https://github.com/nayzo/json-schema-validator-bundle) · [NzoFileDownloaderBundle](https://github.com/nayzo/NzoFileDownloaderBundle) · [NzoGrabberBundle](https://github.com/nayzo/NzoGrabberBundle) · [NzoS3AwsBundle](https://github.com/nayzo/NzoS3AwsBundle) · [NzoHoneypotBundle](https://github.com/nayzo/NzoHoneypotBundle)
 
-<p align="center"><sub>Symfony Certified Expert Developer (SensioLabs) · AWS Solutions Architect training · 🇫🇷 French · 🇬🇧 English · Native Arabic</sub></p>
+<p align="center"><sub><a href="https://connect.symfony.com/profile/nayzo">Symfony Certified Expert Developer</a></sub></p>
