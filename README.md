@@ -15,16 +15,18 @@
 
 I'm a software architect and tech lead. I design systems that handle heavy traffic, lead the teams that build them, and still write code. I choose the stack to fit the problem.
 
-My work covers microservices, event-driven systems, APIs, identity and SSO, payments, cloud infrastructure and AI engineering, for companies such as Le Monde, Le Figaro and Bourse Direct. I also build MCP servers and agent workflows that let AI assistants work safely with production systems.
+My work covers microservices, event-driven systems, APIs, identity and SSO, payments, cloud infrastructure and AI engineering. I have worked in media, online brokerage, e-commerce, ticketing and e-learning, for companies such as Le Monde, Le Figaro, Bourse Direct and Atos. I also build MCP servers and agent workflows that let AI assistants work safely with production systems.
 
 ### Highlights
 
-- Architecture owner of Le Monde group's subscription platform, with **750K+ subscribers** and **1.5M+ users a day** across 5 titles
-- I build MCP servers with strict guardrails. At Le Monde, my MCP servers and AI skills were adopted by **19+ people** and cut production investigations from **a day to an hour**
+- Architecture owner of a subscription platform with **750K+ subscribers** and **1.5M+ users a day**
+- I build MCP servers with strict guardrails. At one company, my MCP servers and AI skills were adopted by **19+ people** and cut production investigations from **a day to an hour**
 - I set up Claude Code and Codex tooling for a whole team, with shared skills, parallel agents and AI code review in CI
-- I designed two SSO platforms, one for Le Monde group and one for Le Figaro group, where I also defined the microservices standards
-- At Le Monde, I built the Salesforce sync that handles **~70K events a day**
-- On a freelance project, I built an AWS architecture from scratch and cut infrastructure costs by **50%**
+- I designed SSO platforms for two large groups and defined the microservices standards for one of them
+- I led the full rewrite of an online brokerage platform with a team of 6 developers
+- I built a live and on-demand video platform, with instant clipping during broadcasts
+- I built a CRM sync that handles **~70K events a day**
+- I built the AWS architecture of an e-commerce platform from scratch and cut infrastructure costs by **50%**
 - I have led, hired and mentored teams of **up to 14 developers**
 
 ### Tech stack
