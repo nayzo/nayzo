@@ -20,7 +20,7 @@ My work covers microservices, event-driven systems, APIs, identity and SSO, paym
 ### Highlights
 
 - Architecture owner of Le Monde group's subscription platform, with **750K+ subscribers** and **1.5M+ users a day** across 5 titles
-- I built 3 MCP servers with strict guardrails, adopted by **19+ people**. They cut production investigations from **a day to an hour**
+- I build MCP servers with strict guardrails. At Le Monde, my MCP servers and AI skills were adopted by **19+ people** and cut production investigations from **a day to an hour**
 - I set up Claude Code and Codex tooling for a whole team, with shared skills, parallel agents and AI code review in CI
 - I designed two SSO platforms, one for Le Monde group and one for Le Figaro group, where I also defined the microservices standards
 - At Le Monde, I built the Salesforce sync that handles **~70K events a day**
