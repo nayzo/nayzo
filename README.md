@@ -51,7 +51,7 @@ My work covers microservices, event-driven systems, APIs, identity and SSO, paym
 | **Architecture** | Microservices, event-driven, API-first, DDD, CQRS, Clean Architecture, REST, GraphQL, OpenAPI, WebSocket, OAuth 2.1 / OIDC, idempotency, high availability |
 | **AI** | Claude Code, Codex, Cursor, OpenCode, MCP SDK, agentic workflows, multi-agent orchestration, prompt and context engineering, AI code review, guardrails |
 | **Languages & frameworks** | TypeScript, Node.js, React, Python, Go, PHP, Symfony, API Platform, FrankenPHP, Phalcon |
-| **Cloud & DevOps** | AWS (EKS, CloudFront), GCP, Kubernetes, Helm, Argo CD, Terraform, Docker, GitHub Actions, GitLab CI, Jenkins, Ansible, Fastly, Varnish, Nginx |
+| **Cloud & DevOps** | AWS, GCP, Kubernetes, Helm, Argo CD, Terraform, Docker, GitHub Actions, GitLab CI, Jenkins, Ansible, Fastly, Varnish, Nginx |
 | **Data & messaging** | PostgreSQL, Aurora, MySQL, MariaDB, MongoDB, Redis / Valkey, Elasticsearch, RabbitMQ, Pub/Sub, SQS |
 | **Identity & payments** | Auth0 / Okta, Stripe, PayPal, Google Play, iTunes, Subscribe with Google (SWG), Salesforce, Chargebee |
 | **Observability & quality** | Grafana, Prometheus, InfluxDB, Telegraf, ELK, Playwright, PHPUnit, Behat, TDD, BDD, OWASP |
