@@ -15,13 +15,13 @@
 
 I'm a software architect and tech lead. I design systems that handle heavy traffic, lead the teams that build them, and still write code. I choose the stack to fit the problem.
 
-I currently work on the subscription, payment and SSO platform at Le Monde, after eight years at Le Figaro. I also build MCP servers and agent workflows that let AI assistants work safely with production systems.
+My work covers microservices, event-driven systems, APIs, identity and SSO, payments, cloud infrastructure and AI engineering, for companies such as Le Monde, Le Figaro and Bourse Direct. I also build MCP servers and agent workflows that let AI assistants work safely with production systems.
 
 ### Highlights
 
-- I own the architecture of Le Monde group's subscription platform, with **750K+ subscribers** and **1.5M+ users a day** across 5 titles
-- I built 3 MCP servers with strict guardrails, now used by **19+ people**. Production investigations take **an hour instead of a day**
-- I set up our team's Claude Code and Codex tooling, with shared skills, parallel agents and AI code review in CI
+- Architecture owner of Le Monde group's subscription platform, with **750K+ subscribers** and **1.5M+ users a day** across 5 titles
+- I built 3 MCP servers with strict guardrails, adopted by **19+ people**. They cut production investigations from **a day to an hour**
+- I set up Claude Code and Codex tooling for a whole team, with shared skills, parallel agents and AI code review in CI
 - I designed two SSO platforms, one for Le Monde group and one for Le Figaro group, where I also defined the microservices standards
 - At Le Monde, I built the Salesforce sync that handles **~70K events a day**
 - On a freelance project, I built an AWS architecture from scratch and cut infrastructure costs by **50%**
